@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আন্তর্জাতিক সংবাদ - বাংলা নিউজ পোর্টাল</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; color: #333; line-height: 1.6; }
+        header { background-color: #003366; color: #fff; padding: 20px; text-align: center; }
+        header h1 { margin: 0; font-size: 28px; }
+        .back-btn { color: #ffcc00; text-decoration: none; font-weight: bold; display: inline-block; margin-top: 10px; }
+        .container { max-width: 1100px; margin: 20px auto; padding: 0 20px; }
+        .page-title { color: #ff6600; border-bottom: 2px solid #ff6600; padding-bottom: 10px; margin-bottom: 20px; }
+        .news-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+        .news-card { background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .news-card img { width: 100%; height: 400px; object-fit: cover; }
+        .news-details { padding: 15px; }
+        .category-tag { color: #008000; font-weight: bold; font-size: 12px; display: block; margin-bottom: 5px; }
+        .news-card h3 { margin: 0 0 10px 0; font-size: 24px; color: #111; }
+        .news-card p { font-size: 16px; color: #555; margin-bottom: 15px; line-height: 1.6; }
+        .news-date { font-size: 12px; color: #888; }
+    
+        .read-more-btn { display:inline-block; margin-top:10px; padding:9px 16px; background:#c90035; color:#fff !important; text-decoration:none; font-weight:bold; border-radius:4px; font-size:14px; }
+        .read-more-btn:hover { background:#a8002c; }
+</style>
+
+<style>.site-footer{background:#111827;color:#fff;text-align:center;padding:30px 15px;margin-top:40px}.site-footer h3{color:#fff;margin:0 0 6px}.site-footer p{color:#d1d5db;font-size:14px;margin:8px 0}.site-footer .links{margin:15px 0}.site-footer a{color:#fff;text-decoration:none;margin:0 9px;display:inline-block}.site-footer a:hover{text-decoration:underline}</style>
+<style>
+/* Final mobile/category fixes */
+.home-summary,.news-summary{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:6;overflow:hidden;line-height:1.65;}
+.category-tag{position:static!important;display:inline-block!important;background:#fff!important;color:#c1121f!important;padding:2px 0!important;border-radius:0!important;box-shadow:none!important;}
+.news-image{position:relative;}
+@media(max-width:768px){.category-tag{position:static!important;background:#fff!important;color:#c1121f!important;}.news-details,.news-card-content{background:#fff!important;position:relative;z-index:2;}}
+</style>
+
+<style>
+/* Professional ticker + ad slots + mobile polish */
+.news-ticker{max-width:1200px;margin:12px auto 18px;background:#fff;border:1px solid #e5e7eb;border-radius:6px;display:flex;align-items:center;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.05)}
+.news-ticker-label{flex:0 0 auto;background:#c1121f;color:#fff;padding:8px 13px;font-weight:700;white-space:nowrap}
+.news-ticker-track{overflow:hidden;flex:1;padding:0 8px}
+.news-ticker-text{display:inline-block;white-space:nowrap;padding-left:100%;animation:tickerMove 22s linear infinite;color:#333;font-weight:600}
+.news-ticker:hover .news-ticker-text{animation-play-state:paused}
+@keyframes tickerMove{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+.ad-slot{width:100%;min-height:90px;margin:18px auto;background:#fafafa;border:1px dashed #cbd5e1;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#94a3b8;font-size:13px;text-align:center}
+.ad-slot.top{max-width:970px;min-height:90px}.ad-slot.in-article{min-height:180px;max-width:850px}.ad-slot.footer-ad{min-height:90px;max-width:970px}
+@media(max-width:768px){.news-ticker{margin:8px 8px 14px}.news-ticker-label{padding:7px 9px;font-size:13px}.news-ticker-text{font-size:13px;animation-duration:18s}.ad-slot{min-height:80px;margin:14px auto}.ad-slot.in-article{min-height:150px}}
+</style>
+
+</head>
+<body>
+<div class="news-ticker" aria-label="সর্বশেষ বার্তা"><div class="news-ticker-label">বিশেষ বার্তা</div><div class="news-ticker-track"><span class="news-ticker-text">সত্য ও নির্ভরযোগ্য সংবাদ জানতে চোখ রাখুন বাংলা সংবাদের সঙ্গে—তথ্য যাচাই করে, দায়িত্বশীলতার সঙ্গে প্রতিটি গুরুত্বপূর্ণ খবর পৌঁছে দিতে আমরা আছি আপনাদের পাশে।</span></div></div>
+
+<div class="ad-slot top" data-ad-slot="top"><span>বিজ্ঞাপনের স্থান • Google AdSense অনুমোদনের পর এখানে AdSense কোড বসবে</span></div>
+
+
+    <header>
+        <h1>বাংলা নিউজ পোর্টাল</h1>
+        <a href="index.html" class="back-btn">← মূল পাতায় ফিরে যান</a>
+    </header>
+
+    <div class="container">
+        <h2 class="page-title">সর্বশেষ আন্তর্জাতিক সংবাদ</h2>
+        <div id="news-container" class="news-grid">
+            <p style="grid-column: 1/-1; text-align:center; padding:20px;">খবর লোড হচ্ছে...</p>
+        </div>
+    </div>
+<script>
+   
+const jsonUrl = 'https://docs.google.com/spreadsheets/d/1gX73WskIs3D-8IcyPJ24NT0xn1KIEJSjMXOF9nCQqTg/gviz/tq?tqx=out:json';
+    const currentPage = window.location.pathname.split("/").pop().replace(".html", "").toLowerCase().trim();
+    const currentCategory = (currentPage === 'index' || currentPage === 'more' || currentPage === '') ? 'politics' : currentPage;
+
+    fetch(jsonUrl)
+        .then(res => {
+            if (!res.ok) throw new Error('Network response was not ok');
+            return res.text();
+        })
+        .then(text => {
+            // গুগল শিটের জেসন ডেটা নিখুঁতভাবে ক্লিন করা
+            const startIdx = text.indexOf('{');
+            const endIdx = text.lastIndexOf('}') + 1;
+            const rawJson = text.substring(startIdx, endIdx);
+            
+            const jsonData = JSON.parse(rawJson);
+            const rows = jsonData.table.rows;
+            
+            const newsList = rows.map(row => {
+                const cells = row.c || [];
+                return {
+                    id: cells[0] ? cells[0].v : '',
+                    category: cells[1] ? cells[1].v : '',
+                    title: cells[2] ? cells[2].v : '',
+                    summary: cells[3] ? cells[3].v : '',
+                    image: cells[4] ? cells[4].v : '',
+                    date: cells[5] ? cells[5].v : ''
+                };
+            });
+
+            const container = document.getElementById('news-container');
+            container.innerHTML = '';
+
+            // হোম/ক্যাটাগরি পেজে সংক্ষিপ্ত খবর দেখানো হবে; পুরো খবর details.html-এ থাকবে
+            const shortSummary = (text) => text || '';
+            
+            // ক্যাটাগরি অনুযায়ী ফিল্টার করা
+            const filteredNews = newsList.filter(news => news.category && news.category.toString().toLowerCase().trim() === currentCategory);
+            
+            if(filteredNews.length === 0) { 
+                container.innerHTML = '<div style="grid-column: 1/-1; text-align:center; padding:40px; color:#888;">নতুন আন্তর্জাতিক খবরের অপেক্ষা করুন...</div>'; 
+                return; 
+            }
+            
+            // লেটেস্ট খবর সবার ওপরে দেখানোর জন্য রিভার্স করা হলো
+            filteredNews.reverse().forEach(news => {
+                container.innerHTML += `
+                    <div class="news-card">
+                        <img src="${news.image}" alt="${news.title}">
+                        <div class="news-details">
+                            <span class="category-tag">আন্তর্জাতিক</span>
+                            <span class="news-date">${news.date}</span>
+                            <h3>${news.title}</h3>
+                            <p class="home-summary">${shortSummary(news.summary)}</p>
+<a class="read-more-btn" href="#news-${news.id}" data-news-id="${news.id}">আরও পড়ুন</a>
+                        </div>
+                    </div>`;
+            });
+        })
+        .catch(err => { 
+            console.error('Error fetching data:', err);
+            document.getElementById('news-container').innerHTML = '<p style="grid-column: 1/-1; text-align:center; padding:20px; color:red;">খবর লোড করতে সমস্যা হচ্ছে। অনুগ্রহ করে গুগল শিটের Share অপশন চেক করুন।</p>'; 
+        });
+</script>
+    
+
+
+<div class="ad-slot footer-ad" data-ad-slot="footer"><span>বিজ্ঞাপনের স্থান • Google AdSense অনুমোদনের পর এখানে AdSense কোড বসবে</span></div>
+
+<footer class="site-footer"><h3>বাংলা সংবাদ</h3><p>সর্বশেষ সংবাদ সবার আগে</p><div class="links"><a href="about.html">আমাদের সম্পর্কে</a><a href="contact.html">যোগাযোগ</a><a href="privacy.html">গোপনীয়তা নীতি</a><a href="disclaimer.html">দাবিত্যাগ</a></div><p>© ২০২৬ বাংলা সংবাদ — সর্বস্বত্ব সংরক্ষিত</p></footer>
+<script src="news-media.js"></script>
+<script src="news-reader.js"></script>
+</body>
+</html>
